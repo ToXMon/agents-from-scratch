@@ -31,6 +31,7 @@ Then paste the step-1 prompt from [method/THE-METHOD.md](method/THE-METHOD.md) i
 - `templates/` - `job.md`, `good.md`, `lessons.md`, the judge prompt, and a `brain/` starter.
 - `docs/FRAMEWORK-OR-SCRATCH.md` - the edge: framework-vs-scratch decision guide and the resource map.
 - `docs/OPEN-STACK.md` - the vendor-agnostic stack: an open-source or low-cost path for every layer (models, memory, harness, scheduling, deployment).
+- `docs/NOTEBOOK-EVAL.md` - what the two NotebookLM course libraries (Ed Donner FDE + AI Orchestrator) add to this repo, mapped to briefing, tool curation and orchestration.
 - `docs/DEPLOY-ON-AKASH.md` - deploying the agent fleet on Akash Network for single-digit dollars a month.
 - `AGENTS.md` - brief for any coding agent working in this repo.
 
