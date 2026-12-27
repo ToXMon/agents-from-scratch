@@ -23,13 +23,15 @@ cp -r templates/ my-first-agent/
 cd my-first-agent/
 ```
 
-Then paste the step-1 prompt from [method/THE-METHOD.md](method/THE-METHOD.md) into any agent (Claude Code, Codex, Cursor, your own loop) and answer its questions. When the job needs a schedule, approvals, or durable background runs, open the [framework guide](docs/FRAMEWORK-OR-SCRATCH.md) and pick the harness that covers the `job.md` fields the job actually uses.
+Then paste the step-1 prompt from [method/THE-METHOD.md](method/THE-METHOD.md) into any agent (Claude Code, Codex, Cursor, your own loop) and answer its questions. When the job needs a schedule, approvals, or durable background runs, open the [framework guide](docs/FRAMEWORK-OR-SCRATCH.md) and pick the harness that covers the `job.md` fields the job actually uses. The repo is vendor-agnostic by default: every layer has an open-source or low-cost path ([docs/OPEN-STACK.md](docs/OPEN-STACK.md)), including deploying the fleet on [Akash](docs/DEPLOY-ON-AKASH.md).
 
 ## Layout
 
 - `method/THE-METHOD.md` - the nine steps, distilled, with the exact prompts (credited).
 - `templates/` - `job.md`, `good.md`, `lessons.md`, the judge prompt, and a `brain/` starter.
 - `docs/FRAMEWORK-OR-SCRATCH.md` - the edge: framework-vs-scratch decision guide and the resource map.
+- `docs/OPEN-STACK.md` - the vendor-agnostic stack: an open-source or low-cost path for every layer (models, memory, harness, scheduling, deployment).
+- `docs/DEPLOY-ON-AKASH.md` - deploying the agent fleet on Akash Network for single-digit dollars a month.
 - `AGENTS.md` - brief for any coding agent working in this repo.
 
 ## Status

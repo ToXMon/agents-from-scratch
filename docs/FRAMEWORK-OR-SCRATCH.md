@@ -48,3 +48,20 @@ All four sources read from their own pages on Dec 26, 2026; star counts are that
 2. **Scratch loop for v1.** One script, one judge. You will learn more in an afternoon than a month inside a framework, and the judge keeps the quality bar.
 3. **Grow into a harness only when a field demands it.** `schedule` -> the background-agents pattern (or OpenWorker's durable sessions). `needs_my_ok` -> OpenWorker's approvals. `good_work` as a metric -> agents-production's evals. A deployed product -> UnderCover's Week 3 shape.
 4. **Keep the four artifacts.** They port between every harness above; the specs are the asset, the runtime is replaceable.
+
+## Vendor-agnostic notes on each resource
+
+Every pick above has an open-source or low-cost route; details per layer live in
+[OPEN-STACK.md](OPEN-STACK.md). The short version:
+
+- **OpenWorker**: MIT, bring-your-own model including Ollama locally, so it is
+  vendor-neutral by design.
+- **Ed Donner's repos**: built for a $10-or-less course budget with free alternatives
+  for every lab (Render instead of AWS, local models instead of paid APIs), so nothing
+  forces a vendor.
+- **agents-production**: the workshop uses an OpenAI key, but the code speaks
+  OpenAI-compatible endpoints; point the base URL at Ollama, DeepSeek or OpenRouter
+  and the patterns carry over.
+- **background-agents**: teaches Inngest's durable-workflow shape; the same shape is
+  self-hostable with open-source Celery, Hatchet or Temporal if you do not want a
+  hosted trigger.
